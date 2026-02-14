@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-outfit: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-logo: "Great Vibes", cursive;
+  --font-script: "Satisfy", cursive;
+}
+
+:root {
+  --primary: #f472b6;
+  --secondary: #a78bfa;
+}
+
+body {
+  @apply bg-[#020617] text-white min-h-screen selection:bg-pink-500/30;
+  font-family: var(--font-sans);
+}
+
+.title-gradient {
+  @apply bg-clip-text text-transparent bg-linear-to-b from-white via-slate-300 to-slate-500;
+}
+
+.glass-card {
+  @apply bg-slate-950/60 backdrop-blur-2xl border border-white/10 shadow-2xl;
+}
+
+.glow-text {
+  text-shadow: 0 0 20px currentColor, 0 0 40px currentColor;
+}
+
+.custom-text-stroke {
+  -webkit-text-stroke: 0.5px rgba(159, 18, 57, 0.2);
+  /* Extremely subtle deep rose edge */
+}
+
+.logo-glow {
+  text-shadow:
+    0 10px 20px rgba(225, 29, 72, 0.1),
+    /* Very soft depth shadow */
+    0 0 15px rgba(255, 255, 255, 0.3);
+  /* Soft white mist for legibility */
+  letter-spacing: 0.05em;
+}
