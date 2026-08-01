@@ -29,6 +29,15 @@ A beautiful, interactive web application that uses the classic FLAMES algorithm 
    ```bash
    npm run dev
    ```
+👨‍💻 Developer
+YENAGANTI KOUSHIK
+
+GitHub:
+https://github.com/Koushik-coder421
+
+## 🌐 Live Demo
+
+Frontend: https://flames-six-pi.vercel.app/
 
 ## 📦 Deployment
 
@@ -42,4 +51,4 @@ The output will be in the `dist/` directory.
 
 ## 📄 License
 
-MIT
+This project is developed for educational purposes.
